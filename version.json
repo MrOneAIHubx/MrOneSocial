@@ -1,17 +1,17 @@
 {
   "app": "MrOneSocial",
-  "version": "1.0.9",
-  "tag": "v1.0.9",
+  "version": "1.1.0",
+  "tag": "v1.1.0",
   "platform": "windows",
   "architecture": "x64",
-  "installer": "MrOneSocial_Setup_1.0.9.exe",
-  "sha256": "001f8c1870af37d1c0e79d5564d7cae8381227c9856c0c21ddc9596e4543928f",
-  "github_release_asset_path": "releases/download/v1.0.9/MrOneSocial_Setup_1.0.9.exe",
+  "installer": "MrOneSocial_Setup_1.1.0.exe",
+  "sha256": "e8f82118e162b53ebf622c2d4d2604c7c4f411b4589c7be4147077c1b6f85305",
+  "github_release_asset_path": "releases/download/v1.1.0/MrOneSocial_Setup_1.1.0.exe",
   "authenticode": "NotSigned",
-  "android_apk": "MrOneSocial_1.0.9.apk",
-  "android_sha256": "a964d55ac2a607bb61e5bb4b9ac164e6a152cb7b8df3e62fd02c011736285553",
-  "android_asset_path": "releases/download/v1.0.9/MrOneSocial_1.0.9.apk",
-  "android_version_code": 10009,
-  "notes": "MrOneSocial 1.0.9",
-  "signature": "3b203eead94610a60e99a55f1f5b2280010fee3ffe7805b9e63ec8827ad02e1f8993487851ad9a8123818b5a52e47e1e58191b963fe6a1f92a9af8936639ef09"
+  "android_apk": "MrOneSocial_1.1.0.apk",
+  "android_sha256": "c96e119bfa6c246ff7443aa4b89e2a2dbe0d1758b290a1614c22db9ac6a14a27",
+  "android_asset_path": "releases/download/v1.1.0/MrOneSocial_1.1.0.apk",
+  "android_version_code": 10100,
+  "notes": "MrOneSocial 1.1.0",
+  "signature": "8a9132647e06d9c5c18061b447ab67883033164ec75a9eb81163f54394435699d3c48b28fa1cf4b52731ec29bddd7cac9fd8ac76fa5ffe885f979ef4a5d33c01"
 }
